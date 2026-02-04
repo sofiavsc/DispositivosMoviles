@@ -207,23 +207,6 @@ fun BotonInferior(icono: ImageVector) {
     }
 }
 
-@Preview (showBackground = true)
-@Composable
-
-fun PantallaConGameOver() {
-    Box(
-        modifier = Modifier.fillMaxSize()
-    ) {
-        // 1️⃣ El juego normal
-        Juego2048()
-
-    }
-
-
-
-
-}
-
 
 
 
